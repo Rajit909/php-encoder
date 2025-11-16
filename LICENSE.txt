@@ -1,0 +1,4 @@
+MIT License
+Copyright (c) 2025 You
+Permission is hereby granted...
+[trimmed for brevity — replace with your chosen license]

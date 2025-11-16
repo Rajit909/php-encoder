@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>PHP → EXE Builder</title>
+  <style>
+    body{ font-family: Arial, sans-serif; padding: 18px; }
+    label{ display:block; margin-top:10px; font-weight:600; }
+    input[type=text]{ width:70%; padding:6px; }
+    button{ margin-left:8px; padding:6px 12px; }
+    #log { margin-top:12px; height:280px; border:1px solid #ddd; padding:8px; overflow:auto; white-space:pre-wrap; background:#fafafa;}
+    .row { margin-top:8px; }
+  </style>
+</head>
+<body>
+  <h2>PHP → EXE Builder (Apache 2.4.57 + PHP 8.2)</h2>
+
+  <label>Source PHP Project</label>
+  <div class="row">
+    <input id="src" readonly /><button id="btnSrc">Browse</button>
+  </div>
+
+  <label>Output (build) folder</label>
+  <div class="row">
+    <input id="out" readonly /><button id="btnOut">Browse</button>
+  </div>
+
+  <label>Encoder options</label>
+  <div class="row">
+    <input id="license" placeholder="Optional license key" />
+    <input id="hosts" placeholder="Optional allowed hosts (comma separated)" style="width:45%; margin-left:8px" />
+  </div>
+
+  <div class="row">
+    <button id="btnBuild">Build Installer (.exe)</button>
+  </div>
+
+  <div id="log"></div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
